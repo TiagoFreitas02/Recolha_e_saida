@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 637a887a4324d5748b3fd3fb971a4493
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - scoreText: {instanceID: 0}
+  - avisoText: {instanceID: 0}
+  - collectSound: {instanceID: 0}
+  - audioPlayer: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
